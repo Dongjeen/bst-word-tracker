@@ -1,0 +1,19 @@
+# Build output
+bin/
+out/
+*.class
+*.jar
+
+# Program state and output
+repository.ser
+results.txt
+output.txt
+
+# IDE
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+.DS_Store
